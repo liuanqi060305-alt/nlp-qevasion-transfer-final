@@ -1,0 +1,20 @@
+QEvasion raw 3448/308, clean 2787/308; {'shared_groups': 39, 'group_rows': 590, 'shared_answer_rows': 14, 'conflict_rows': 17, 'total_removed': 661}
+QE labels: {'0': 869, '1': 1644, '2': 274}, test {'0': 79, '1': 206, '2': 23}
+QNLI sample 3000/1000; official validation labels used
+Grouped validation: [{'ngram': 1, 'weight': None, 'macro_f1': 0.3853148604751282}, {'ngram': 1, 'weight': 'balanced', 'macro_f1': 0.48932292595561105}, {'ngram': 2, 'weight': None, 'macro_f1': 0.3720609745352013}, {'ngram': 2, 'weight': 'balanced', 'macro_f1': 0.511500279471735}]
+majority               Accuracy=0.6688 Macro-F1=0.2672
+tfidf                  Accuracy=0.5325 Macro-F1=0.4211
+Encoding 0/2787
+Encoding 512/2787
+Encoding 1024/2787
+Encoding 1536/2787
+Encoding 2048/2787
+Encoding 2560/2787
+Encoding 0/308
+pretrained             Accuracy=0.4838 Macro-F1=0.4179
+improved               Accuracy=0.5390 Macro-F1=0.4651
+direct_transfer        Accuracy=0.5040 Macro-F1=0.3404
+qn_majority            Accuracy=0.4950 Macro-F1=0.3311
+adapted_transfer       Accuracy=0.5390 Macro-F1=0.5337
+Best observed: improved confusion= [[36, 32, 11], [54, 116, 36], [5, 4, 14]]
+Elapsed 49.27s; predictions.csv per model and metrics.json written.

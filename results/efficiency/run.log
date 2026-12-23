@@ -1,0 +1,42 @@
+QNLI original train=104743 validation=5463; eligible=104717; test=1000
+Eligible class counts={0: 52364, 1: 52353}; matched pool=3000; test={0: 495, 1: 505}
+tfidf_full_10_seed42             n= 10471 acc=0.5830 f1=0.5784 sec=0.89
+tfidf_full_30_seed42             n= 31415 acc=0.6110 f1=0.6106 sec=2.38
+tfidf_full_100_seed42            n=104717 acc=0.6050 f1=0.6050 sec=6.18
+tfidf_full_10_seed43             n= 10471 acc=0.5610 f1=0.5586 sec=0.74
+tfidf_full_30_seed43             n= 31415 acc=0.5810 f1=0.5805 sec=2.18
+tfidf_full_10_seed44             n= 10471 acc=0.5880 f1=0.5843 sec=0.82
+tfidf_full_30_seed44             n= 31415 acc=0.6010 f1=0.6003 sec=2.15
+tfidf_matched_10_seed42          n=   300 acc=0.5200 f1=0.5104 sec=0.05
+tfidf_matched_30_seed42          n=   900 acc=0.5370 f1=0.5294 sec=0.10
+tfidf_matched_100_seed42         n=  3000 acc=0.5390 f1=0.5337 sec=0.24
+tfidf_matched_10_seed43          n=   300 acc=0.5320 f1=0.5312 sec=0.05
+tfidf_matched_30_seed43          n=   900 acc=0.5460 f1=0.5441 sec=0.08
+tfidf_matched_10_seed44          n=   300 acc=0.5160 f1=0.5154 sec=0.05
+tfidf_matched_30_seed44          n=   900 acc=0.5220 f1=0.5183 sec=0.08
+Encoding 0/3000
+Encoding 512/3000
+Encoding 1024/3000
+Encoding 1536/3000
+Encoding 2048/3000
+Encoding 2560/3000
+Encoding 0/1000
+Encoding 512/1000
+minilm_matched_10_seed42         n=   300 acc=0.5240 f1=0.5238 sec=0.01
+minilm_matched_30_seed42         n=   900 acc=0.5240 f1=0.5234 sec=0.01
+minilm_matched_100_seed42        n=  3000 acc=0.5470 f1=0.5455 sec=0.03
+minilm_matched_10_seed43         n=   300 acc=0.5460 f1=0.5460 sec=0.01
+minilm_matched_30_seed43         n=   900 acc=0.5490 f1=0.5470 sec=0.01
+minilm_matched_10_seed44         n=   300 acc=0.5050 f1=0.5025 sec=0.01
+minilm_matched_30_seed44         n=   900 acc=0.5400 f1=0.5361 sec=0.02
+         model  ratio  runs  n_train  accuracy_mean  accuracy_std  macro_f1_mean  macro_f1_std  seconds_mean
+minilm_matched    0.1     3      300       0.525000      0.020518       0.524087      0.021755      0.009210
+minilm_matched    0.3     3      900       0.537667      0.012662       0.535474      0.011803      0.013898
+minilm_matched    1.0     1     3000       0.547000      0.000000       0.545523      0.000000      0.025332
+    tfidf_full    0.1     3    10471       0.577333      0.014364       0.573775      0.013437      0.815531
+    tfidf_full    0.3     3    31415       0.597667      0.015275       0.597147      0.015320      2.235860
+    tfidf_full    1.0     1   104717       0.605000      0.000000       0.604968      0.000000      6.175456
+ tfidf_matched    0.1     3      300       0.522667      0.008327       0.519006      0.010834      0.050256
+ tfidf_matched    0.3     3      900       0.535000      0.012124       0.530604      0.012973      0.090065
+ tfidf_matched    1.0     1     3000       0.539000      0.000000       0.533661      0.000000      0.244316
+Encoding 15.49 s; total elapsed=33.78 s
