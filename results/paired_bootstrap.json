@@ -1,0 +1,22 @@
+{
+  "qe_improved_minus_tfidf": {
+    "observed_difference": 0.043908698150964265,
+    "interval_95_percent": [
+      -0.04000996991519748,
+      0.1157828769522992
+    ],
+    "groups": 56,
+    "repetitions": 2000,
+    "seed": 2026
+  },
+  "qn_full_minus_3000": {
+    "observed_difference": 0.07130711895352249,
+    "interval_95_percent": [
+      0.034972430950199154,
+      0.10761113434690861
+    ],
+    "groups": 945,
+    "repetitions": 2000,
+    "seed": 2026
+  }
+}

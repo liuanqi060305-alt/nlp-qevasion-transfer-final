@@ -24,6 +24,7 @@ python -m pip install -r requirements.txt
 python download_data.py
 python qevasion_transfer.py --cache . --output reproduced_baseline
 python data_efficiency.py --cache . --output reproduced_efficiency
+python paired_analysis.py --cache . --results results
 ```
 
 也可跳过 download_data.py，在联网环境由 datasets 和 transformers 自动下载。预训练编码器冻结；实验实际在 Windows CPU 上运行。源任务官方测试集保持 308 条，剔除共享采访 URL、完全重复回答、冲突标签及训练侧重复样本后保留 2787 条。QNLI 测试来自官方 validation 的固定分层抽样，所有扩展对照使用同一 1000 条测试数据。
@@ -32,6 +33,7 @@ python data_efficiency.py --cache . --output reproduced_efficiency
 
 - qevasion_transfer.py：统一字段适配、数据清理、基线、迁移及原始图表。
 - data_efficiency.py：完整 QNLI 标签预算和 3000 条匹配训练池的对照，保存每轮指标、混淆矩阵和逐样本概率。
+- paired_analysis.py：按采访 URL 或规范化问题进行 2000 次配对组 Bootstrap，结果保存在 results/paired_bootstrap.json。
 - config.json：版本、种子、训练参数和原始 Parquet 文件校验值。
 - results/baseline：原任务及迁移结果、预测概率和复现检验。
 - results/efficiency：21 次训练的结果、预测、汇总、固定验证 ID。
